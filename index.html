@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Controller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND LAYER -->
+    <div id="background"></div>
+
+    <!-- UI PANEL -->
+    <div class="panel">
+        <h1>Background Controls</h1>
+
+        <button id="colorBtn">Change Color</button>
+
+        <div class="control">
+            <label for="brightness">Brightness</label>
+            <input type="range" id="brightness" min="50" max="150" value="100">
+        </div>
+
+        <div class="control">
+            <label for="contrast">Contrast</label>
+            <input type="range" id="contrast" min="50" max="150" value="100">
+        </div>
+
+        <p id="colorCode">rgb(15, 23, 42)</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
